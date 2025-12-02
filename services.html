@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Services | Lagyan Media</title>
+    <meta name="description" content="Comprehensive digital services by Lagyan Media: Web Development, Social Media, Marketing, E-commerce, Branding, and Automation." />
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Outfit', 'sans-serif'],
+            },
+            colors: {
+              brand: {
+                50: '#f0f9ff',
+                100: '#e0f2fe',
+                200: '#bae6fd',
+                300: '#7dd3fc',
+                400: '#38bdf8',
+                500: '#0ea5e9',
+                600: '#0284c7',
+                700: '#0369a1',
+                800: '#075985',
+                900: '#0c4a6e',
+                950: '#082f49',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 10px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0f172a;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #334155;
+        border-radius: 5px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #475569;
+      }
+      
+      .service-card:hover .service-icon {
+        background-color: #0284c7;
+        color: white;
+        transform: scale(1.1);
+      }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-brand-500 selection:text-white flex flex-col min-h-screen">
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-6 bg-transparent">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="index.html" class="flex items-center gap-2">
+                 <img src="logo.png" alt="Lagyan Media" class="h-10 w-auto object-contain mix-blend-screen" onerror="this.onerror=null; this.src='https://via.placeholder.com/150x50?text=LAGYAN+MEDIA&bg=000000&textColor=ffffff';"/>
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="index.html" class="text-sm font-medium text-slate-300 hover:text-brand-400 transition-colors">Home</a>
+                <a href="services.html" class="text-sm font-medium text-brand-400 transition-colors">Services</a>
+                <a href="index.html#portfolio" class="text-sm font-medium text-slate-300 hover:text-brand-400 transition-colors">Portfolio</a>
+                <a href="index.html#about" class="text-sm font-medium text-slate-300 hover:text-brand-400 transition-colors">About</a>
+                <a href="index.html#contact" class="px-5 py-2.5 text-sm font-semibold text-white bg-brand-600 rounded-full hover:bg-brand-500 transition-all shadow-[0_0_20px_rgba(2,132,199,0.3)] hover:shadow-[0_0_30px_rgba(2,132,199,0.5)]">
+                    Get Started
+                </a>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <button id="mobile-menu-btn" class="md:hidden text-slate-100 focus:outline-none">
+                <i data-lucide="menu" class="w-7 h-7"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-slate-900 border-b border-slate-800">
+            <div class="flex flex-col p-6 space-y-4">
+                <a href="index.html" class="text-lg font-medium text-slate-300 hover:text-brand-400">Home</a>
+                <a href="services.html" class="text-lg font-medium text-brand-400">Services</a>
+                <a href="index.html#portfolio" class="text-lg font-medium text-slate-300 hover:text-brand-400">Portfolio</a>
+                <a href="index.html#about" class="text-lg font-medium text-slate-300 hover:text-brand-400">About</a>
+                <a href="index.html#contact" class="text-center px-5 py-3 text-base font-semibold text-white bg-brand-600 rounded-lg hover:bg-brand-500 transition-colors">
+                    Get Started
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="relative pt-32 pb-20 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute top-[-20%] right-[-10%] w-[600px] h-[600px] bg-brand-600/10 rounded-full blur-[100px]"></div>
+            <div class="absolute bottom-[-10%] left-[-10%] w-[500px] h-[500px] bg-purple-600/10 rounded-full blur-[100px]"></div>
+            <div class="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20"></div>
+        </div>
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <span class="inline-block py-1 px-3 rounded-full bg-brand-900/50 border border-brand-700/50 text-brand-300 text-xs font-semibold tracking-wide uppercase mb-6">
+                What We Do
+            </span>
+            <h1 class="text-4xl md:text-6xl font-bold text-white mb-6">
+                Comprehensive <br/>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-purple-400">Digital Solutions</span>
+            </h1>
+            <p class="text-lg text-slate-400 max-w-2xl mx-auto">
+                From high-performance code to strategic marketing, we provide end-to-end services to elevate your brand in the digital landscape.
+            </p>
+        </div>
+    </header>
+
+    <!-- Services Grid -->
+    <main class="flex-grow py-12 bg-slate-950 relative z-10">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Website Development -->
+                <div class="service-card group p-8 bg-slate-900/50 rounded-2xl border border-slate-800 hover:border-brand-600/50 transition-all duration-300 relative overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-br from-brand-600/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative z-10">
+                        <div class="service-icon w-14 h-14 bg-slate-800 rounded-xl flex items-center justify-center mb-6 text-brand-400 transition-all duration-300 shadow-lg">
+                            <i data-lucide="code" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3 group-hover:text-brand-300 transition-colors">Website Development</h3>
+                        <p class="text-slate-400 leading-relaxed mb-4">
+                            Custom, high-performance websites built with modern technologies like React, Next.js, and Tailwind CSS. We ensure your site is fast, responsive, and SEO-friendly.
+                        </p>
+                        <ul class="text-sm text-slate-500 space-y-2">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-500"></i> Corporate Websites</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-500"></i> Web Applications</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-500"></i> Landing Pages</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Social Media Management -->
+                <div class="service-card group p-8 bg-slate-900/50 rounded-2xl border border-slate-800 hover:border-brand-600/50 transition-all duration-300 relative overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-br from-brand-600/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative z-10">
+                        <div class="service-icon w-14 h-14 bg-slate-800 rounded-xl flex items-center justify-center mb-6 text-brand-400 transition-all duration-300 shadow-lg">
+                            <i data-lucide="share-2" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3 group-hover:text-brand-300 transition-colors">Social Media Management</h3>
+                        <p class="text-slate-400 leading-relaxed mb-4">
+                            Strategic content creation and community management to grow your brand presence across all major platforms like Instagram, LinkedIn, and Twitter.
+                        </p>
+                         <ul class="text-sm text-slate-500 space-y-2">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-500"></i> Content Strategy</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-500"></i> Community Engagement</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-500"></i> Analytics Reporting</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Digital Marketing -->
+                <div class="service-card group p-8 bg-slate-900/50 rounded-2xl border border-slate-800 hover:border-brand-600/50 transition-all duration-300 relative overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-br from-brand-600/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative z-10">
+                        <div class="service-icon w-14 h-14 bg-slate-800 rounded-xl flex items-center justify-center mb-6 text-brand-400 transition-all duration-300 shadow-lg">
+                            <i data-lucide="trending-up" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3 group-hover:text-brand-300 transition-colors">Digital Marketing</h3>
+                        <p class="text-slate-400 leading-relaxed mb-4">
+                            Data-driven SEO, PPC, and email marketing campaigns designed to convert leads into loyal customers and maximize your ROI.
+                        </p>
+                        <ul class="text-sm text-slate-500 space-y-2">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-500"></i> SEO Optimization</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-500"></i> Google & Meta Ads</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-500"></i> Email Automation</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- E-commerce Solutions -->
+                <div class="service-card group p-8 bg-slate-900/50 rounded-2xl border border-slate-800 hover:border-brand-600/50 transition-all duration-300 relative overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-br from-brand-600/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative z-10">
+                        <div class="service-icon w-14 h-14 bg-slate-800 rounded-xl flex items-center justify-center mb-6 text-brand-400 transition-all duration-300 shadow-lg">
+                            <i data-lucide="shopping-cart" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3 group-hover:text-brand-300 transition-colors">E-commerce Solutions</h3>
+                        <p class="text-slate-400 leading-relaxed mb-4">
+                            Scalable online stores with seamless payment integration, inventory management, and user-friendly checkout flows using Shopify or Custom builds.
+                        </p>
+                        <ul class="text-sm text-slate-500 space-y-2">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-500"></i> Shopify Development</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-500"></i> Payment Gateway Setup</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-500"></i> Conversion Optimization</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Branding -->
+                <div class="service-card group p-8 bg-slate-900/50 rounded-2xl border border-slate-800 hover:border-brand-600/50 transition-all duration-300 relative overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-br from-brand-600/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative z-10">
+                        <div class="service-icon w-14 h-14 bg-slate-800 rounded-xl flex items-center justify-center mb-6 text-brand-400 transition-all duration-300 shadow-lg">
+                            <i data-lucide="palette" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3 group-hover:text-brand-300 transition-colors">Branding & Identity</h3>
+                        <p class="text-slate-400 leading-relaxed mb-4">
+                            Logo design, brand guidelines, and visual identity packages that tell your story and make your business unforgettable.
+                        </p>
+                        <ul class="text-sm text-slate-500 space-y-2">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-500"></i> Logo Design</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-500"></i> Brand Guidelines</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-500"></i> Visual Identity</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Workflow Automation -->
+                <div class="service-card group p-8 bg-slate-900/50 rounded-2xl border border-slate-800 hover:border-brand-600/50 transition-all duration-300 relative overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-br from-brand-600/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative z-10">
+                        <div class="service-icon w-14 h-14 bg-slate-800 rounded-xl flex items-center justify-center mb-6 text-brand-400 transition-all duration-300 shadow-lg">
+                            <i data-lucide="zap" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3 group-hover:text-brand-300 transition-colors">Workflow Automation</h3>
+                        <p class="text-slate-400 leading-relaxed mb-4">
+                            Streamline your business operations with custom automated workflows, CRM integrations, and Zapier setups to save time and reduce errors.
+                        </p>
+                         <ul class="text-sm text-slate-500 space-y-2">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-500"></i> CRM Integration</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-500"></i> Task Automation</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-500"></i> Custom Scripts</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- CTA -->
+            <div class="mt-20 text-center">
+                <div class="bg-gradient-to-r from-brand-900/50 to-slate-900 p-12 rounded-3xl border border-brand-800/30">
+                    <h2 class="text-3xl font-bold text-white mb-4">Ready to Transform Your Business?</h2>
+                    <p class="text-slate-400 mb-8 max-w-xl mx-auto">Contact us today to discuss your project and find out how Lagyan Media can help you achieve your digital goals.</p>
+                    <a href="index.html#contact" class="inline-flex items-center justify-center px-8 py-4 text-base font-bold text-white bg-brand-600 rounded-lg hover:bg-brand-500 transition-all hover:scale-105 shadow-[0_0_20px_rgba(2,132,199,0.4)]">
+                        Let's Talk
+                        <i data-lucide="arrow-right" class="ml-2 w-5 h-5"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 border-t border-slate-900 pt-16 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <!-- Brand -->
+                <div class="col-span-1 md:col-span-1">
+                    <a href="index.html" class="flex items-center gap-2 mb-6">
+                         <img src="logo.png" alt="Lagyan Media" class="h-8 w-auto object-contain mix-blend-screen" onerror="this.onerror=null; this.src='https://via.placeholder.com/150x50?text=LAGYAN+MEDIA&bg=000000&textColor=ffffff';"/>
+                    </a>
+                    <p class="text-slate-500 leading-relaxed mb-6">
+                        Your partner in digital transformation. We build brands that matter.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="text-slate-500 hover:text-brand-400 transition-colors"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                        <a href="#" class="text-slate-500 hover:text-brand-400 transition-colors"><i data-lucide="twitter" class="w-5 h-5"></i></a>
+                        <a href="#" class="text-slate-500 hover:text-brand-400 transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                        <a href="#" class="text-slate-500 hover:text-brand-400 transition-colors"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-slate-500 hover:text-brand-400 transition-colors text-sm">Home</a></li>
+                        <li><a href="services.html" class="text-slate-500 hover:text-brand-400 transition-colors text-sm">Services</a></li>
+                        <li><a href="index.html#portfolio" class="text-slate-500 hover:text-brand-400 transition-colors text-sm">Portfolio</a></li>
+                        <li><a href="index.html#about" class="text-slate-500 hover:text-brand-400 transition-colors text-sm">About</a></li>
+                        <li><a href="index.html#contact" class="text-slate-500 hover:text-brand-400 transition-colors text-sm">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h4 class="text-white font-bold mb-6">Services</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-slate-500 hover:text-brand-400 transition-colors text-sm">Web Development</a></li>
+                        <li><a href="#" class="text-slate-500 hover:text-brand-400 transition-colors text-sm">Digital Marketing</a></li>
+                        <li><a href="#" class="text-slate-500 hover:text-brand-400 transition-colors text-sm">Branding</a></li>
+                        <li><a href="#" class="text-slate-500 hover:text-brand-400 transition-colors text-sm">Automation</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter -->
+                <div>
+                    <h4 class="text-white font-bold mb-6">Stay Updated</h4>
+                    <p class="text-slate-500 text-sm mb-4">Subscribe to our newsletter for the latest tech trends.</p>
+                    <form class="flex" action="https://formspree.io/f/xnnevbnk" method="POST">
+                        <input type="email" name="email" required placeholder="Email address" class="bg-slate-900 border border-slate-800 text-white px-4 py-2 rounded-l-lg focus:outline-none focus:border-brand-500 w-full text-sm" />
+                        <button type="submit" class="bg-brand-600 px-4 py-2 rounded-r-lg text-white hover:bg-brand-500 transition-colors">Go</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-900 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-slate-600 text-sm">
+                    &copy; 2024 Lagyan Media. All rights reserved.
+                </p>
+                <div class="flex items-center gap-2 text-slate-600 text-sm">
+                    <span>Made with</span>
+                    <i data-lucide="heart" class="w-3 h-3 text-red-500 fill-red-500"></i>
+                    <span>in Digital Space</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                navbar.classList.add('bg-slate-950/90', 'backdrop-blur-md', 'border-b', 'border-slate-800', 'py-4');
+                navbar.classList.remove('py-6', 'bg-transparent');
+            } else {
+                navbar.classList.remove('bg-slate-950/90', 'backdrop-blur-md', 'border-b', 'border-slate-800', 'py-4');
+                navbar.classList.add('py-6', 'bg-transparent');
+            }
+        });
+
+        // Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        let isMenuOpen = false;
+
+        mobileBtn.addEventListener('click', () => {
+            isMenuOpen = !isMenuOpen;
+            if (isMenuOpen) {
+                mobileMenu.classList.remove('hidden');
+                // Small timeout to allow removing hidden before animating opacity if desired, 
+                // but for simple toggle:
+                mobileBtn.innerHTML = '<i data-lucide="x" class="w-7 h-7"></i>';
+            } else {
+                mobileMenu.classList.add('hidden');
+                mobileBtn.innerHTML = '<i data-lucide="menu" class="w-7 h-7"></i>';
+            }
+            lucide.createIcons();
+        });
+    </script>
+</body>
+</html>
